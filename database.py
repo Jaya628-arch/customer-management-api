@@ -11,3 +11,4 @@ db_url = "postgresql://postgres:Maths7%2A%40@localhost:5432/jaya"
 engine=create_engine(db_url)
 s1=sessionmaker(autocommit=False,autoflush=False,bind=engine)
 hi
+hello
